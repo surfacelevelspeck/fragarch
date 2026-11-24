@@ -20,7 +20,6 @@
     },
     "allowedVariants": { "glass": ["clearquartz", "smokyquartz"] },
     "skipVariants": { "wood": ["veryaged"] },
-    "requiresTrait": "wood-basic",
     "width": 3,
     "height": 3,
     "output": { "type": "Block", "code": "fragarch:doortall-sleek-windowed-{wood}" }
@@ -34,7 +33,6 @@
       "N": { "type": "item", "code": "game:metalnailsandstrips-*", "quantity": 1 }
     },
     "skipVariants": { "wood": ["veryaged"] },
-    "requiresTrait": "wood-basic",
     "width": 3,
     "height": 3,
     "output": { "type": "Block", "code": "fragarch:doortall-sleek-panel-{wood}" }
