@@ -1,6 +1,6 @@
 {
     "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
-    "type": "Content",
+    "type": "Code",
     "modid": "fragarch",
     "name": "Fragmented Architecture",
     "authors": [
@@ -10,6 +10,7 @@
     "version": "0.1.3",
     "dependencies": {
         "game": "",
+        "attributerenderinglibrary": "",
         "bdtree": ""
     }
 }

@@ -1,0 +1,99 @@
+{
+  "code": "windowdzong",
+  "class": "BlockGeneric",
+  "entityBehaviors": [
+    { "name": "fragarch.FragRotatablePlaceable", "properties": { "height": 1 } },
+    { "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes" }
+  ],
+  "behaviors": [
+    { "name": "RotateablePlaceable", "properties": { "intervalDeg": 90 } },
+    {
+      "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
+      "properties": {
+        "name": {
+          "*": ["fragarch:block-windowdzong", " {section} \"{style}\" ({material})"]
+        },
+        "handbook": {
+          "codeForGrouping": {
+            "@section-(top|middle|bottom)::style-*::material-oak": "fragarch:windowdzong-*"
+          },
+          "excludeFromHandbookSearch": {
+            "@section-(top|middle|bottom)::style-oak": false,
+            "@section-(top|middle|bottom)": true
+          }
+        },
+        "shape": { "*": { "base": "fragarch:block/wood/window/dzong/dzong-{section}-{style}" } },
+        "textures": {
+          "*": {
+            "material": { "base": "game:block/wood/door/sleek/{material}" },
+            "material1": { "base": "game:block/wood/path/{material}1" }
+          }
+        },
+        "collisionSelectionBoxes": {
+          "section-top": [
+            { "x1": 0, "y1": 0, "z1": 0.125, "x2": 0.09375, "y2": 0.5, "z2": 0.3125 },
+            { "x1": 0.906, "y1": 0, "z1": 0.125, "x2": 1, "y2": 0.5, "z2": 0.3125 },
+            { "x1": 0, "y1": 0.5, "z1": 0.125, "x2": 0.125, "y2": 0.8125, "z2": 0.3125 },
+            { "x1": 0.875, "y1": 0.5, "z1": 0.125, "x2": 1, "y2": 0.8125, "z2": 0.3125 },
+            { "x1": 0, "y1": 0.8125, "z1": 0.09375, "x2": 1, "y2": 0.9375, "z2": 0.34375 },
+            { "x1": 0, "y1": 0.9375, "z1": 0.0625, "x2": 1, "y2": 1, "z2": 0.375 }
+          ],
+          "section-middle::style-empty": [
+            { "x1": 0, "y1": 0, "z1": 0.125, "x2": 0.09375, "y2": 1, "z2": 0.3125 },
+            { "x1": 0.906, "y1": 0, "z1": 0.1376, "x2": 1, "y2": 1, "z2": 0.3125 }
+          ],
+          "section-middle::style-bar": [
+            { "x1": 0, "y1": 0, "z1": 0.125, "x2": 0.09375, "y2": 1, "z2": 0.3125 },
+            { "x1": 0.906, "y1": 0, "z1": 0.125, "x2": 1, "y2": 1, "z2": 0.3125 },
+            { "x1": 0.09375, "y1": 0.4375, "z1": 0.1565, "x2": 0.906, "y2": 0.5625, "z2": 0.28125 }
+          ],
+          "section-middle::style-ladder": [
+            { "x1": 0, "y1": 0, "z1": 0.125, "x2": 0.09375, "y2": 1, "z2": 0.3125 },
+            { "x1": 0.906, "y1": 0, "z1": 0.125, "x2": 1, "y2": 1, "z2": 0.3125 },
+            { "x1": 0.09375, "y1": 0.8125, "z1": 0.1565, "x2": 0.906, "y2": 0.9375, "z2": 0.28125 },
+            { "x1": 0.09375, "y1": 0.0625, "z1": 0.1565, "x2": 0.906, "y2": 0.1875, "z2": 0.28125 }
+          ],
+          "section-bottom": [
+            { "x1": 0, "y1": 0, "z1": 0.0625, "x2": 1, "y2": 0.0625, "z2": 0.375 },
+            { "x1": 0, "y1": 0.0625, "z1": 0.09375, "x2": 1, "y2": 0.1875, "z2": 0.34375 },
+            { "x1": 0, "y1": 0.1875, "z1": 0.125, "x2": 0.09375, "y2": 1, "z2": 0.3125 },
+            { "x1": 0.906, "y1": 0.1875, "z1": 0.125, "x2": 1, "y2": 1, "z2": 0.3125 },
+            { "x1": 0.09375, "y1": 0.5625, "z1": 0.1565, "x2": 0.906, "y2": 0.6875, "z2": 0.28125 }
+          ]
+        }
+      }
+    },
+    {
+      "name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+      "properties": {
+        "variantGroups": [
+          { "code": "section", "states": ["top", "middle", "bottom"] },
+          { "code": "style", "states": ["leaf", "diamond", "point", "empty", "bar", "ladder"] },
+          { "code": "material", "loadFromProperties": "block/wood" }
+        ],
+        "creativeInventory": { "general": ["material-oak"], "decorative": ["material-oak"], "fragarch": ["*"] },
+        "skipVariants": [
+          "section-top::style-empty",
+          "section-top::style-bar",
+          "section-top::style-ladder",
+          "section-middle::style-leaf",
+          "section-middle::style-diamond",
+          "section-middle::style-point",
+          "section-bottom::style-empty",
+          "section-bottom::style-bar",
+          "section-bottom::style-ladder"
+        ]
+      }
+    }
+  ],
+  "blockMaterial": "Wood",
+  "drawType": "JSON",
+  "sideSolid": { "all": false },
+  "sideOpaque": { "all": false },
+  "sideAo": { "all": false },
+  "lightAbsorption": 0,
+  "materialDensity": 600,
+  "combustibleProps": { "burnTemperature": 600, "burnDuration": 10 },
+  "sounds": { "place": "game:block/planks", "hit": "game:block/planks", "break": "game:block/planks", "walk": "game:walk/wood" },
+  "collisionSelectionBoxes": [{ "x1": 0, "y1": 0, "z1": 0.125, "x2": 1, "y2": 1, "z2": 0.3125 }]
+}

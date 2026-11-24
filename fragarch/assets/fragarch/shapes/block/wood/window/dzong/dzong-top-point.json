@@ -1,0 +1,213 @@
+{
+  "editor": { "allAngles": false, "singleTexture": false },
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textureSizes": {},
+  "textures": { "material": "block/wood/door/sleek/oak", "material1": "block/wood/path/oak1" },
+	"elements": [
+		{
+			"name": "yathoe",
+			"from": [0, 15, 1],
+			"to": [16, 16, 6],
+			"rotationOrigin": [8, -16, 2.75],
+			"faces": {
+				"north": {"texture": "#material1", "uv": [0, 10, 16, 11]},
+				"east": {"texture": "#material1", "uv": [0, 10, 5, 11]},
+				"south": {"texture": "#material1", "uv": [0, 10, 16, 11]},
+				"west": {"texture": "#material1", "uv": [11, 10, 16, 11]},
+				"up": {"texture": "#material1", "uv": [0, 2.5, 16, 7.5], "rotation": 180},
+				"down": {"texture": "#material1", "uv": [0, 2.5, 16, 7.5], "rotation": 180}
+			},
+			"children": [
+				{
+					"name": "horzhu",
+					"from": [0, -2, 0.5],
+					"to": [16, 0, 4.5],
+					"rotationOrigin": [8, -2.99282, 1.75],
+					"faces": {
+						"north": {"texture": "#material1", "uv": [0, 10, 16, 12]},
+						"east": {"texture": "#material1", "uv": [11, 10, 15, 12]},
+						"south": {"texture": "#material1", "uv": [0, 10, 16, 12]},
+						"west": {"texture": "#material1", "uv": [2.5, 10, 6.5, 12]},
+						"down": {"texture": "#material1", "uv": [0, 3, 16, 7], "rotation": 180}
+					},
+					"children": [
+						{
+							"name": "horzhu_l",
+							"from": [14, -5, 0.5],
+							"to": [16, 0, 3.5],
+							"rotationOrigin": [8, -1.98924, -4.17334],
+							"faces": {
+								"north": {"texture": "#material", "uv": [9, 2, 14, 4], "rotation": 90},
+								"east": {"texture": "#material", "uv": [9, 4, 14, 7], "rotation": 90},
+								"south": {"texture": "#material", "uv": [9, 9, 14, 7], "rotation": 90},
+								"west": {"texture": "#material", "uv": [9, 12, 14, 9], "rotation": 90},
+								"down": {"texture": "#material", "uv": [5, 3.5, 8, 5.5], "rotation": 90}
+							},
+							"children": [
+								{
+									"name": "horzhu_li",
+									"from": [-2.75, 2, 0.5],
+									"to": [0.25, 5, 2.5],
+									"faces": {
+										"north": {"texture": "#material", "uv": [9.5, 2, 12.5, 5], "rotation": 90},
+										"south": {"texture": "#material", "uv": [9.5, 5.5, 12.5, 8.5], "rotation": 90},
+										"west": {"texture": "#material", "uv": [4.5, 7.5, 6.5, 10.5]},
+										"down": {"texture": "#material", "uv": [4.5, 10.5, 6.5, 13.5], "rotation": 270}
+									}
+								},
+								{
+									"name": "horzhu_li2",
+									"from": [-1.19199, 0.83254, 0.501],
+									"to": [1.30801, 1.83254, 2.499],
+									"rotationOrigin": [0.05801, 1.33254, 1],
+									"faces": {
+										"north": {"texture": "#material", "uv": [6, 11.5, 7, 14], "rotation": 90},
+										"south": {"texture": "#material", "uv": [6, 9, 7, 11.5], "rotation": 90},
+										"down": {"texture": "#material", "uv": [9.002, 3, 11, 5.5], "rotation": 90}
+									},
+									"rotationZ": -60
+								},
+								{
+									"name": "horzhu_li3",
+									"from": [-1.60048, 1.55801, 0.502],
+									"to": [-0.10048, 2.55801, 2.498],
+									"rotationOrigin": [-0.85048, 2.05801, 1],
+									"faces": {
+										"north": {"texture": "#material", "uv": [13, 2, 14, 3.5], "rotation": 90},
+										"south": {"texture": "#material", "uv": [13, 3.5, 14, 5], "rotation": 90},
+										"down": {"texture": "#material", "uv": [7.504, 5.5, 9.5, 7], "rotation": 90}
+									},
+									"rotationZ": -30
+								},
+								{
+									"name": "horzhu_li4",
+									"from": [-4.60048, 4.55801, 0.501],
+									"to": [-3.10048, 5.55801, 2.499],
+									"rotationOrigin": [-3.85048, 5.05801, 1],
+									"faces": {
+										"north": {"texture": "#material", "uv": [13, 10.5, 14, 12], "rotation": 90},
+										"south": {"texture": "#material", "uv": [13, 4, 14, 5.5], "rotation": 90},
+										"down": {"texture": "#material", "uv": [7, 6, 8.998, 7.5], "rotation": 90}
+									},
+									"rotationZ": -30
+								},
+								{
+									"name": "horzhu_li5",
+									"from": [-3.81699, 3.61603, 0.502],
+									"to": [-1.81699, 4.61603, 2.498],
+									"rotationOrigin": [-2.81699, 4.11603, 1],
+									"faces": {
+										"north": {"texture": "#material", "uv": [4, 12, 5, 14], "rotation": 90},
+										"south": {"texture": "#material", "uv": [4, 10, 5, 12], "rotation": 90},
+										"down": {"texture": "#material", "uv": [9, 4.5, 10.996, 6.5], "rotation": 90}
+									},
+									"rotationZ": -60
+								}
+							]
+						},
+						{
+							"name": "horzhu_r",
+							"from": [0, -5, 0.5],
+							"to": [2, 0, 3.5],
+							"rotationOrigin": [8, -1.98924, 6.67334],
+							"faces": {
+								"north": {"texture": "#material", "uv": [9, 4, 14, 2], "rotation": 90},
+								"east": {"texture": "#material", "uv": [9, 7, 14, 4], "rotation": 90},
+								"south": {"texture": "#material", "uv": [9, 7, 14, 9], "rotation": 90},
+								"west": {"texture": "#material", "uv": [9, 9, 14, 12], "rotation": 90},
+								"down": {"texture": "#material", "uv": [5, 3.5, 8, 5.5], "rotation": 270}
+							},
+							"children": [
+								{
+									"name": "horzhu_ri",
+									"from": [1.75, 2, 0.5],
+									"to": [4.75, 5, 2.5],
+									"faces": {
+										"north": {"texture": "#material", "uv": [9.5, 13.5, 12.5, 10.5], "rotation": 90},
+										"east": {"texture": "#material", "uv": [6.5, 11, 4.5, 14]},
+										"south": {"texture": "#material", "uv": [10.5, 9.5, 13.5, 6.5], "rotation": 90},
+										"down": {"texture": "#material", "uv": [4.5, 11, 6.5, 8], "rotation": 270}
+									}
+								},
+								{
+									"name": "horzhu_ri2",
+									"from": [0.69199, 0.83254, 0.501],
+									"to": [3.19199, 1.83254, 2.499],
+									"rotationOrigin": [1.94199, 1.33254, 1],
+									"faces": {
+										"north": {"texture": "#material", "uv": [6, 14, 7, 11.5], "rotation": 90},
+										"south": {"texture": "#material", "uv": [6, 11.5, 7, 9], "rotation": 90},
+										"down": {"texture": "#material", "uv": [7.502, 9, 9.5, 6.5], "rotation": 90}
+									},
+									"rotationZ": 60
+								},
+								{
+									"name": "horzhu_ri3",
+									"from": [2.10048, 1.55801, 0.502],
+									"to": [3.60048, 2.55801, 2.498],
+									"rotationOrigin": [2.85048, 2.05801, 1],
+									"faces": {
+										"north": {"texture": "#material", "uv": [13, 3.5, 14, 2], "rotation": 90},
+										"south": {"texture": "#material", "uv": [13, 5, 14, 3.5], "rotation": 90},
+										"down": {"texture": "#material", "uv": [13.504, 2, 15.5, 0.5], "rotation": 90}
+									},
+									"rotationZ": 30
+								},
+								{
+									"name": "horzhu_ri4",
+									"from": [5.10048, 4.55801, 0.501],
+									"to": [6.60048, 5.55801, 2.499],
+									"rotationOrigin": [5.85048, 5.05801, 1],
+									"faces": {
+										"north": {"texture": "#material", "uv": [13, 12, 14, 10.5], "rotation": 90},
+										"south": {"texture": "#material", "uv": [13, 5.5, 14, 4], "rotation": 90},
+										"down": {"texture": "#material", "uv": [9, 5, 10.998, 3.5], "rotation": 90}
+									},
+									"rotationZ": 30
+								},
+								{
+									"name": "horzhu_ri5",
+									"from": [3.81699, 3.61603, 0.502],
+									"to": [5.81699, 4.61603, 2.498],
+									"rotationOrigin": [4.81699, 4.11603, 1],
+									"faces": {
+										"north": {"texture": "#material", "uv": [4, 14, 5, 12], "rotation": 90},
+										"south": {"texture": "#material", "uv": [4, 12, 5, 10], "rotation": 90},
+										"down": {"texture": "#material", "uv": [4, 6.5, 5.996, 4.5], "rotation": 90}
+									},
+									"rotationZ": 60
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "kachung_l",
+					"from": [14.5, -15, 1],
+					"to": [16, -7, 4],
+					"faces": {
+						"north": {"texture": "#material", "uv": [12.5, 2, 14, 10]},
+						"east": {"texture": "#material", "uv": [7.5, 3.5, 10.5, 11.5]},
+						"south": {"texture": "#material", "uv": [14, 5, 12.5, 13]},
+						"west": {"texture": "#material", "uv": [13, 3, 10, 11]},
+						"down": {"texture": "#material", "uv": [9.5, 12, 12.5, 13.5], "rotation": 90}
+					}
+				},
+				{
+					"name": "kachung_r",
+					"from": [0, -15, 1],
+					"to": [1.5, -7, 4],
+					"faces": {
+						"north": {"texture": "#material", "uv": [14, 2, 12.5, 10]},
+						"east": {"texture": "#material", "uv": [12.5, 2.5, 9.5, 10.5]},
+						"south": {"texture": "#material", "uv": [12.5, 5, 14, 13]},
+						"west": {"texture": "#material", "uv": [7, 5, 10, 13]},
+						"down": {"texture": "#material", "uv": [6, 5, 9, 3.5], "rotation": 90}
+					}
+				}
+			]
+		}
+	],
+	"animations": []
+}

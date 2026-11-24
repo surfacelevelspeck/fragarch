@@ -11,10 +11,7 @@
   // hirudo
 
   // tempestar
-  "fragarch:block-windowdzong-*": "Akaza-setu window",
-  // varash
+  "fragarch:block-windowdzong": "Dzong window"
 
-  // overrides
-  "game:block-door-1x3gate-*": "1 by 3 gate",
-  "bdtree:block-door-1x3gate-*": "1 by 3 gate"
+  // varash
 }
