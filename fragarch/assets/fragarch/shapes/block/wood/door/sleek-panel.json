@@ -7,7 +7,7 @@
   "textureHeight": 16,
   "textureSizes": {},
   "textures": {
-    "wood": "game:block/wood/door/plank/oak",
+    "wood": "game:block/wood/door/sleek/oak",
     "metal": "game:block/metal/ingot/iron"
   },
   "elements": [

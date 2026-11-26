@@ -2,26 +2,16 @@
   "code": "windowdzong",
   "class": "BlockGeneric",
   "entityBehaviors": [
-    { "name": "fragarch.FragRotatablePlaceable", "properties": { "height": 1 } },
-    { "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes" }
+    { "name": "Fragarch.RotatablePlaceable", "properties": { "height": 1 } },
+    { "name": "Fragarch.ShapeTexturesFromAttributes" }
   ],
   "behaviors": [
     { "name": "RotateablePlaceable", "properties": { "intervalDeg": 90 } },
     {
-      "name": "AttributeRenderingLibrary.BlockShapeTexturesFromAttributes",
+      "name": "Fragarch.BlockShapeTexturesFromAttributes",
       "properties": {
-        "name": {
-          "*": ["fragarch:block-windowdzong", " {section} \"{style}\" ({material})"]
-        },
-        "handbook": {
-          "codeForGrouping": {
-            "@section-(top|middle|bottom)::style-*::material-oak": "fragarch:windowdzong-*"
-          },
-          "excludeFromHandbookSearch": {
-            "@section-(top|middle|bottom)::style-oak": false,
-            "@section-(top|middle|bottom)": true
-          }
-        },
+        "name": { "*": ["fragarch:block-windowdzong", " {section} \"{style}\""] },
+        "description": { "fragarch:block-windowdzong": ["An akaza-setu {material} window in the \"{style}\" style."] },
         "shape": { "*": { "base": "fragarch:block/wood/window/dzong/dzong-{section}-{style}" } },
         "textures": {
           "*": {
@@ -66,13 +56,17 @@
     {
       "name": "AttributeRenderingLibrary.GenerateCreativeStacks",
       "properties": {
-        "variantGroups": [
+        "variantgroups": [
           { "code": "section", "states": ["top", "middle", "bottom"] },
           { "code": "style", "states": ["leaf", "diamond", "point", "empty", "bar", "ladder"] },
-          { "code": "material", "loadFromProperties": "block/wood" }
+          { "code": "material", "states": ["aged"], "loadFromProperties": "block/wood" }
         ],
-        "creativeInventory": { "general": ["material-oak"], "decorative": ["material-oak"], "fragarch": ["*"] },
-        "skipVariants": [
+        "creativeinventory": {
+          "general": ["material-oak"],
+          "construction": ["material-oak"],
+          "fragarch": ["*"]
+        },
+        "skipvariants": [
           "section-top::style-empty",
           "section-top::style-bar",
           "section-top::style-ladder",
@@ -94,6 +88,6 @@
   "lightAbsorption": 0,
   "materialDensity": 600,
   "combustibleProps": { "burnTemperature": 600, "burnDuration": 10 },
-  "sounds": { "place": "game:block/planks", "hit": "game:block/planks", "break": "game:block/planks", "walk": "game:walk/wood" },
-  "collisionSelectionBoxes": [{ "x1": 0, "y1": 0, "z1": 0.125, "x2": 1, "y2": 1, "z2": 0.3125 }]
+  "selectionBox": { "x1": 0, "y1": 0, "z1": 0, "x2": 1, "y2": 1, "z2": 1 },
+  "sounds": { "place": "game:block/planks", "hit": "game:block/planks", "break": "game:block/planks", "walk": "game:walk/wood" }
 }

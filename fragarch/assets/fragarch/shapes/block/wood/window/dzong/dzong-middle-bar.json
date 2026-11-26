@@ -3,7 +3,7 @@
   "textureWidth": 16,
   "textureHeight": 16,
   "textureSizes": {},
-  "textures": { "material": "block/wood/door/sleek/oak", "material1": "block/wood/path/oak1" },
+  "textures": { "material": "game:block/wood/door/sleek/oak", "material1": "game:block/wood/path/oak1" },
   "elements": [
     {
       "name": "kachung",
