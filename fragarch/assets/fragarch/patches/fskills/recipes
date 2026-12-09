@@ -1,6 +1,6 @@
 [
+  { "file": "fragarch:recipes/grid/door", "op": "AddMerge", "path": "/0/requiresTrait", "value": "wood-basic" },
   { "file": "fragarch:recipes/grid/door", "op": "AddMerge", "path": "/1/requiresTrait", "value": "wood-basic" },
-  { "file": "fragarch:recipes/grid/door", "op": "AddMerge", "path": "/2/requiresTrait", "value": "wood-basic" },
   { "file": "fragarch:recipes/grid/door-tall", "op": "AddMerge", "path": "/1/requiresTrait", "value": "wood-basic" },
   { "file": "fragarch:recipes/grid/door-tall", "op": "AddMerge", "path": "/2/requiresTrait", "value": "wood-basic" }
 ]
