@@ -2,10 +2,10 @@
   "code": "doorpanel",
   "class": "BlockGeneric",
   "entityClass": "Generic",
-
   "behaviors": [{ "name": "Lockable" }, { "name": "Door" }, { "name": "BlockEntityInteract" }],
   "entityBehaviors": [{ "name": "Door" }],
   "variantgroups": [{ "code": "wood", "states": ["aged"], "loadFromProperties": "block/wood" }],
+  "tags": ["woodworking"],
   "attributes": {
     "handbook": { "groupBy": ["fragarch:doorpanel-*"] },
     "width": 1,

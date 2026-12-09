@@ -2,13 +2,13 @@
   "code": "doortall",
   "class": "BlockGeneric",
   "entityClass": "Generic",
-
   "behaviors": [{ "name": "Lockable" }, { "name": "Door" }, { "name": "BlockEntityInteract" }],
   "entityBehaviors": [{ "name": "Door" }],
   "variantgroups": [
     { "code": "style", "states": ["sleek-windowed", "sleek-panel", "solid"] },
     { "code": "wood", "states": ["aged", "veryaged"], "loadFromProperties": "block/wood" }
   ],
+  "tags": ["woodworking"],
   "skipVariants": ["doortall-sleek-windowed-veryaged", "doortall-sleek-panel-veryaged"],
   "attributes": {
     "handbook": { "groupBy": ["fragarch:doortall-{style}-*"] },
