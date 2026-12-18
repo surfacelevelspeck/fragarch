@@ -1,0 +1,86 @@
+[
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/0/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/1/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/2/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/3/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/4/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/5/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/6/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/7/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/8/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/9/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/10/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  },
+  {
+    "file": "fragarch:compatibility/bdtree/recipes/grid/closest-door-tall-panel",
+    "op": "Replace",
+    "path": "/11/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }, { "modid": "bdtree" }]
+  }
+]

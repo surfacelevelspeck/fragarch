@@ -15,7 +15,7 @@
     "easingSpeed": 10
   },
   "creativeinventory": { "general": ["*"], "decorative": ["*"], "fragarch": ["*"] },
-  "shape": { "base": "fragarch:block/wood/door/sleek-panel" },
+  "shape": { "base": "game:block/wood/door/sleek-panel" },
   "textures": {
     "wood": { "base": "game:block/wood/door/sleek/{wood}" },
     "metal": { "base": "game:block/metal/ingot/iron" }

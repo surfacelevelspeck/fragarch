@@ -1,11 +1,12 @@
 [
   {
     "name": "Tall solid door",
-    "ingredientPattern": "WW,WW,WW",
+    "ingredientPattern": "_WW,_WW,NWW",
     "ingredients": {
-      "W": { "type": "item", "code": "game:plank-{wood}", "quantity": 3 }
+      "W": { "type": "item", "code": "game:plank-{wood}", "quantity": 3 },
+      "N": { "type": "item", "code": "game:metalnailsandstrips-*", "quantity": 1 }
     },
-    "width": 2,
+    "width": 3,
     "height": 3,
     "output": { "type": "block", "code": "fragarch:doortall-solid-{wood}" }
   },

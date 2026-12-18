@@ -1,0 +1,30 @@
+[
+  {
+    "file": "fragarch:recipes/grid/door",
+    "op": "Replace",
+    "path": "/0/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }]
+  },
+  {
+    "file": "fragarch:recipes/grid/door",
+    "op": "Replace",
+    "path": "/1/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }]
+  },
+  {
+    "file": "fragarch:recipes/grid/door-tall",
+    "op": "Replace",
+    "path": "/1/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }]
+  },
+  {
+    "file": "fragarch:recipes/grid/door-tall",
+    "op": "Replace",
+    "path": "/2/ingredients/N",
+    "value": { "type": "item", "code": "betterruins:br-schematic-door", "consume": false },
+    "dependsOn": [{ "modid": "betterruins" }]
+  }
+]
